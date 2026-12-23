@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="mad-skills: Muzhik from Kalambur looks into a mirror and Salvador Dali looks back, both with long moustaches">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="mad-skills: Muzhik from Kalambur (white clown face, huge horizontal moustache) looks into a mirror and Salvador Dali looks back, both with long moustaches">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#fdf6e3"/><stop offset="1" stop-color="#f5e6c8"/>
+      <stop offset="0" stop-color="#fdf6e3"/><stop offset="1" stop-color="#f3e2bd"/>
     </linearGradient>
     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#c7d2fe"/>
@@ -10,55 +10,53 @@
   <rect x="4" y="4" width="232" height="232" rx="30" fill="url(#bg)"/>
 
   <!-- mirror (oval, gold frame) on the right -->
-  <ellipse cx="160" cy="118" rx="60" ry="80" fill="url(#glass)" stroke="#b45309" stroke-width="7"/>
-  <ellipse cx="160" cy="118" rx="60" ry="80" fill="none" stroke="#fcd34d" stroke-width="2"/>
-  <path d="M150 196 h20 l6 26 h-32 z" fill="#b45309"/>
+  <ellipse cx="162" cy="116" rx="58" ry="78" fill="url(#glass)" stroke="#b45309" stroke-width="7"/>
+  <ellipse cx="162" cy="116" rx="58" ry="78" fill="none" stroke="#fcd34d" stroke-width="2"/>
+  <path d="M152 192 h20 l6 28 h-32 z" fill="#b45309"/>
 
-  <!-- ===== Dali reflection (inside mirror, facing out) ===== -->
+  <!-- ===== Dali reflection (inside mirror) ===== -->
   <g>
-    <circle cx="160" cy="120" r="34" fill="#f5c9a0"/>
-    <!-- slicked dark hair -->
-    <path d="M126 112 C128 84 192 84 194 112 C186 96 134 96 126 112 Z" fill="#1e293b"/>
-    <path d="M128 110 C140 100 180 100 192 110" fill="none" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
-    <!-- wide staring eyes -->
-    <circle cx="149" cy="116" r="6.5" fill="#fff"/><circle cx="171" cy="116" r="6.5" fill="#fff"/>
-    <circle cx="150" cy="117" r="3" fill="#1e293b"/><circle cx="170" cy="117" r="3" fill="#1e293b"/>
-    <!-- nose -->
-    <path d="M160 120 l-3 12 h6 z" fill="#e8b48c"/>
-    <!-- iconic thin UPTURNED moustache: flat base + sharp straight points up -->
-    <path d="M151 132 L169 132" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M153 132 L147 118 L143 103" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M167 132 L173 118 L177 103" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- suit collar -->
-    <path d="M138 150 L160 168 L182 150 L182 176 L138 176 Z" fill="#334155"/>
-    <path d="M160 156 l-5 12 h10 z" fill="#fff"/>
+    <circle cx="162" cy="118" r="33" fill="#f5c9a0"/>
+    <path d="M130 110 C132 84 192 84 194 110 C186 95 138 95 130 110 Z" fill="#1e293b"/>
+    <path d="M132 108 C144 99 180 99 192 108" fill="none" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="151" cy="114" r="6.5" fill="#fff"/><circle cx="173" cy="114" r="6.5" fill="#fff"/>
+    <circle cx="152" cy="115" r="3" fill="#1e293b"/><circle cx="172" cy="115" r="3" fill="#1e293b"/>
+    <path d="M162 118 l-3 12 h6 z" fill="#e8b48c"/>
+    <path d="M153 130 L171 130" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M155 130 L149 116 L145 101" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M169 130 L175 116 L179 101" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M140 148 L162 166 L184 148 L184 176 L140 176 Z" fill="#334155"/>
+    <path d="M162 154 l-5 12 h10 z" fill="#fff"/>
   </g>
 
-  <!-- ===== Muzhik (left, facing the mirror) ===== -->
+  <!-- ===== Muzhik (left, white clown face, huge horizontal moustache) ===== -->
   <g>
-    <!-- head -->
-    <circle cx="66" cy="120" r="40" fill="#f5c9a0"/>
-    <!-- furazhka cap with red band -->
-    <path d="M28 104 C30 74 104 74 106 104 Z" fill="#3f3f46"/>
-    <rect x="28" y="100" width="78" height="11" rx="3" fill="#dc2626"/>
-    <path d="M100 104 q18 2 22 10 q-16 4 -24 -2 z" fill="#27272a"/>
-    <circle cx="67" cy="86" r="4" fill="#fcd34d"/>
-    <!-- black eye circle + eye -->
-    <circle cx="80" cy="116" r="9" fill="#3f3f46" opacity="0.55"/>
-    <circle cx="82" cy="115" r="4" fill="#1e293b"/>
-    <!-- big red nose toward mirror -->
-    <circle cx="101" cy="128" r="10" fill="#ef4444"/>
-    <!-- HUGE bushy long moustache (the signature), sweeping toward the mirror -->
-    <path d="M99 138 C118 132 140 136 150 150 C138 158 116 154 99 146 Z" fill="#4a2c17"/>
-    <path d="M99 138 C82 132 62 136 52 150 C64 158 84 154 99 146 Z" fill="#4a2c17"/>
-    <path d="M99 138 C118 132 140 136 150 150" fill="none" stroke="#3a2210" stroke-width="1.5"/>
-    <!-- medal / order -->
-    <circle cx="52" cy="176" r="7" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
-    <path d="M52 170 l2 4 4 0 -3 3 1 4 -4 -2 -4 2 1 -4 -3 -3 4 0 z" fill="#b45309"/>
-    <!-- collar -->
-    <path d="M34 158 L66 176 L98 158 L98 196 L34 196 Z" fill="#5b6472"/>
+    <!-- dark robe -->
+    <path d="M22 158 L66 178 L110 158 L114 214 L18 214 Z" fill="#3a2a20"/>
+    <!-- red scarf -->
+    <path d="M40 156 C44 176 88 176 92 156 L96 168 C90 190 42 190 36 168 Z" fill="#c02626"/>
+    <path d="M58 176 l-4 34 h12 l-2 -34 z" fill="#c02626"/>
+    <!-- white cross medal on red ribbon -->
+    <path d="M62 186 h8 v10 h-8 z" fill="#c02626"/>
+    <path d="M63 197 h6 v4 h4 v6 h-4 v4 h-6 v-4 h-4 v-6 h4 z" fill="#f5f5f0" stroke="#9ca3af" stroke-width="0.8"/>
+    <!-- white clown face -->
+    <circle cx="66" cy="118" r="40" fill="#f7f5ef"/>
+    <!-- black eye sockets + wide eyes -->
+    <ellipse cx="52" cy="112" rx="12" ry="15" fill="#1c1917"/>
+    <ellipse cx="82" cy="112" rx="12" ry="15" fill="#1c1917"/>
+    <circle cx="53" cy="113" r="5.5" fill="#fff"/><circle cx="81" cy="113" r="5.5" fill="#fff"/>
+    <circle cx="54" cy="114" r="2.6" fill="#1c1917"/><circle cx="80" cy="114" r="2.6" fill="#1c1917"/>
+    <!-- big red clown nose -->
+    <circle cx="67" cy="132" r="11" fill="#dc2626"/>
+    <circle cx="63" cy="128" r="3" fill="#f87171"/>
+    <!-- HUGE long horizontal tan moustache (the signature, propeller-like) -->
+    <path d="M67 140 C100 132 138 130 158 136 C150 143 110 145 67 145 Z" fill="#c9a36a"/>
+    <path d="M67 140 C38 132 16 132 6 138 C20 145 44 145 67 145 Z" fill="#c9a36a"/>
+    <path d="M67 140 C100 132 138 130 158 136" fill="none" stroke="#a8824c" stroke-width="1.2"/>
+    <path d="M67 140 C38 132 16 132 6 138" fill="none" stroke="#a8824c" stroke-width="1.2"/>
+    <!-- dark fur cap with red band -->
+    <path d="M26 100 C26 70 106 70 106 100 C106 106 26 106 26 100 Z" fill="#2b2118"/>
+    <ellipse cx="66" cy="80" rx="42" ry="16" fill="#3a2a20"/>
+    <rect x="26" y="96" width="80" height="12" rx="3" fill="#c02626"/>
   </g>
-
-  <!-- the long moustaches nearly meet at the mirror: the visual pun -->
-  <path d="M150 150 q6 -2 9 -8" fill="none" stroke="#4a2c17" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
 </svg>
