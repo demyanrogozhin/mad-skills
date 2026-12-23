@@ -1,0 +1,7 @@
+.beads/
+.gc/
+.agents/
+.pi/
+.dolt/
+*.db
+*.gate.lock*
