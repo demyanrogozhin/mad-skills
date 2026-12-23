@@ -1,7 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="mad-skills">
-  <rect x="2" y="2" width="60" height="60" rx="15" fill="#1e1b4b"/>
-  <polygon points="35,7 17,37 29,37 25,57 47,25 34,25" fill="#fbbf24"/>
-  <circle cx="20" cy="20" r="2.6" fill="#22d3ee"/>
-  <circle cx="46" cy="44" r="2.6" fill="#22d3ee"/>
-  <path d="M16 47q6 5 12 1" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="mad-skills: Muzhik from Kalambur looks into a mirror and Salvador Dali looks back, both with long moustaches">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/><stop offset="1" stop-color="#f5e6c8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#c7d2fe"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="232" height="232" rx="30" fill="url(#bg)"/>
+
+  <!-- mirror (oval, gold frame) on the right -->
+  <ellipse cx="160" cy="118" rx="60" ry="80" fill="url(#glass)" stroke="#b45309" stroke-width="7"/>
+  <ellipse cx="160" cy="118" rx="60" ry="80" fill="none" stroke="#fcd34d" stroke-width="2"/>
+  <path d="M150 196 h20 l6 26 h-32 z" fill="#b45309"/>
+
+  <!-- ===== Dali reflection (inside mirror, facing out) ===== -->
+  <g>
+    <circle cx="160" cy="120" r="34" fill="#f5c9a0"/>
+    <!-- slicked dark hair -->
+    <path d="M126 112 C128 84 192 84 194 112 C186 96 134 96 126 112 Z" fill="#1e293b"/>
+    <path d="M128 110 C140 100 180 100 192 110" fill="none" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+    <!-- wide staring eyes -->
+    <circle cx="149" cy="116" r="6.5" fill="#fff"/><circle cx="171" cy="116" r="6.5" fill="#fff"/>
+    <circle cx="150" cy="117" r="3" fill="#1e293b"/><circle cx="170" cy="117" r="3" fill="#1e293b"/>
+    <!-- nose -->
+    <path d="M160 120 l-3 12 h6 z" fill="#e8b48c"/>
+    <!-- iconic thin UPTURNED moustache: flat base + sharp straight points up -->
+    <path d="M151 132 L169 132" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M153 132 L147 118 L143 103" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M167 132 L173 118 L177 103" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- suit collar -->
+    <path d="M138 150 L160 168 L182 150 L182 176 L138 176 Z" fill="#334155"/>
+    <path d="M160 156 l-5 12 h10 z" fill="#fff"/>
+  </g>
+
+  <!-- ===== Muzhik (left, facing the mirror) ===== -->
+  <g>
+    <!-- head -->
+    <circle cx="66" cy="120" r="40" fill="#f5c9a0"/>
+    <!-- furazhka cap with red band -->
+    <path d="M28 104 C30 74 104 74 106 104 Z" fill="#3f3f46"/>
+    <rect x="28" y="100" width="78" height="11" rx="3" fill="#dc2626"/>
+    <path d="M100 104 q18 2 22 10 q-16 4 -24 -2 z" fill="#27272a"/>
+    <circle cx="67" cy="86" r="4" fill="#fcd34d"/>
+    <!-- black eye circle + eye -->
+    <circle cx="80" cy="116" r="9" fill="#3f3f46" opacity="0.55"/>
+    <circle cx="82" cy="115" r="4" fill="#1e293b"/>
+    <!-- big red nose toward mirror -->
+    <circle cx="101" cy="128" r="10" fill="#ef4444"/>
+    <!-- HUGE bushy long moustache (the signature), sweeping toward the mirror -->
+    <path d="M99 138 C118 132 140 136 150 150 C138 158 116 154 99 146 Z" fill="#4a2c17"/>
+    <path d="M99 138 C82 132 62 136 52 150 C64 158 84 154 99 146 Z" fill="#4a2c17"/>
+    <path d="M99 138 C118 132 140 136 150 150" fill="none" stroke="#3a2210" stroke-width="1.5"/>
+    <!-- medal / order -->
+    <circle cx="52" cy="176" r="7" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+    <path d="M52 170 l2 4 4 0 -3 3 1 4 -4 -2 -4 2 1 -4 -3 -3 4 0 z" fill="#b45309"/>
+    <!-- collar -->
+    <path d="M34 158 L66 176 L98 158 L98 196 L34 196 Z" fill="#5b6472"/>
+  </g>
+
+  <!-- the long moustaches nearly meet at the mirror: the visual pun -->
+  <path d="M150 150 q6 -2 9 -8" fill="none" stroke="#4a2c17" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
 </svg>
